@@ -1,98 +1,42 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#172554">
-<title>Share My Location</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#07172e">
+<title>Victoria FC | Official Club Website</title>
 <style>
-:root{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#172033;background:#f3f6fb}
-*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:20px}
-main{width:min(100%,460px);background:white;border-radius:22px;padding:26px;box-shadow:0 12px 40px #10204418}
-h1{font-size:1.55rem;margin:0 0 8px}p{line-height:1.5;color:#526078}
-label{display:block;font-weight:650;margin:18px 0 7px}
-input{width:100%;padding:14px;border:1px solid #cbd5e1;border-radius:12px;font-size:1rem}
-button{width:100%;border:0;border-radius:12px;padding:14px 16px;font-size:1rem;font-weight:700;background:#1d4ed8;color:white;margin-top:14px}
-button.secondary{background:#e8eefb;color:#17336b}
-.small{font-size:.86rem}.notice{background:#eff6ff;border-radius:12px;padding:13px;color:#1e3a8a;font-size:.9rem}
-#status{min-height:24px;margin-top:12px;font-size:.92rem;overflow-wrap:anywhere}
-.hidden{display:none}.pin{font-size:2.2rem}
-</style>
-</head>
+:root{--navy:#07172e;--blue:#1670d2;--cyan:#65caff;--paper:#f3f6fb;--ink:#142238;--muted:#718096;--line:#e5ebf3;--card:#fff;--shadow:0 12px 30px #07172e12}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}.wrap{width:min(1120px,92%);margin:auto}a{text-decoration:none}.top{background:#041022;color:#c8d8e9;font-size:11px;padding:9px 0}.top .wrap{display:flex;justify-content:space-between;gap:12px}.header{background:var(--navy);color:white;position:sticky;top:0;z-index:10}.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:15px}.brand{display:flex;align-items:center;gap:10px;color:white;font-weight:950;letter-spacing:.5px}.crest{width:42px;height:48px;background:linear-gradient(140deg,#268cf2,#064a9c);clip-path:polygon(0 0,100% 0,91% 76%,50% 100%,9% 76%);display:grid;place-items:center;font-size:23px}.brand small{display:block;font-size:9px;letter-spacing:2px;color:#a9c5e2}.links{display:flex;gap:22px}.links a{color:#d9e7f6;font-size:12px;font-weight:800}.links a:hover{color:var(--cyan)}button{font:inherit;cursor:pointer}.btn{border:0;border-radius:10px;background:var(--blue);color:white;padding:12px 17px;font-weight:850}.btn.alt{background:transparent;border:1px solid #ffffff66}.menu{display:none;background:transparent;color:white;border:1px solid #ffffff55;border-radius:8px;padding:7px 11px;font-size:20px}.hero{background:radial-gradient(circle at 80% 20%,#1c66b8,transparent 33%),linear-gradient(115deg,#06152c,#0d2d56 60%,#07172e);color:white}.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:25px;align-items:center;padding:65px 0}.eyebrow{font-size:10px;font-weight:950;letter-spacing:2.4px;color:#73cfff}.hero h1{font-size:clamp(42px,7vw,70px);line-height:.98;letter-spacing:-2px;margin:15px 0}.hero h1 span{color:#65caff}.hero p{max-width:520px;color:#c5d7eb;line-height:1.7;font-size:14px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:23px}.ball{font-size:clamp(130px,22vw,220px);text-align:center;filter:drop-shadow(0 20px 20px #0005);transform:rotate(-18deg)}.ticker{background:#0b2342;color:#dcecff;padding:13px;text-align:center;font-size:11px;font-weight:900;letter-spacing:2px}.ticker b{color:#65caff}.section{padding:58px 0}.head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:22px}.head h2{font-size:clamp(25px,4vw,35px);margin:7px 0 0}.head p,.muted{color:var(--muted);font-size:12px}.grid{display:grid;gap:17px}.matches{grid-template-columns:repeat(3,1fr)}.card{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:19px}.match{position:relative;overflow:hidden}.match:before{content:"";position:absolute;top:0;left:0;width:100%;height:4px;background:linear-gradient(90deg,var(--blue),var(--cyan))}.meta,.bottom{display:flex;justify-content:space-between;gap:8px;color:var(--muted);font-size:10px;font-weight:800}.teams{display:flex;align-items:center;justify-content:space-around;margin:22px 0}.team{text-align:center;font-weight:900;font-size:12px}.badge{width:43px;height:48px;margin:0 auto 8px;background:linear-gradient(140deg,#268cf2,#064a9c);color:white;clip-path:polygon(0 0,100% 0,91% 76%,50% 100%,9% 76%);display:grid;place-items:center;font-size:19px}.opponent .badge{background:linear-gradient(140deg,#ee6268,#a51d2c)}.vs{color:#9aa8ba;font-size:11px;font-weight:900}.bottom{border-top:1px solid var(--line);padding-top:13px}.status{background:#e8f7ef;color:#168456;padding:5px 8px;border-radius:20px}.split{display:grid;grid-template-columns:1.1fr .9fr;gap:18px}.table-card{padding:0;overflow:hidden}.table-title{padding:18px 18px 0}.table-title h3{margin:0}.scroll{overflow:auto}table{width:100%;border-collapse:collapse;min-width:390px;font-size:12px}th,td{padding:12px 9px;text-align:center;border-bottom:1px solid var(--line)}th{background:#f7f9fc;color:var(--muted);font-size:10px;text-transform:uppercase}td:first-child,th:first-child{text-align:left;padding-left:17px}.club{display:flex;align-items:center;gap:8px;font-weight:800}.mini{background:var(--blue);color:white;width:22px;height:25px;display:grid;place-items:center;clip-path:polygon(0 0,100% 0,91% 76%,50% 100%,9% 76%)}.highlight{background:#edf6ff}.players{grid-template-columns:repeat(4,1fr)}.tools{display:flex;gap:9px;margin-bottom:16px;flex-wrap:wrap}.tools input,.tools select{background:white;border:1px solid var(--line);border-radius:9px;padding:11px;min-width:170px}.tools input{flex:1}.player{padding:0;text-align:center;overflow:hidden}.player-top{background:linear-gradient(145deg,#0b2a50,#1670d2);color:white;padding:17px;position:relative}.shirt{font-size:48px}.num{position:absolute;right:12px;top:10px;font-size:23px;color:#ffffff99;font-weight:950}.player-info{padding:13px 7px}.player-info h3{margin:0 0 4px;font-size:15px}.player-info p{margin:0;color:var(--muted);font-size:11px}.pos{display:inline-block;background:#eaf3ff;color:#1767b6;padding:5px 9px;border-radius:20px;font-size:10px;font-weight:900;margin-top:9px}.news{grid-template-columns:repeat(3,1fr)}.news-art{height:125px;display:grid;place-items:center;border-radius:11px;background:linear-gradient(135deg,#0a2c55,#1670d2);font-size:52px}.news-card h3{font-size:16px;margin:13px 0 7px}.news-card p{font-size:12px;line-height:1.6;color:var(--muted);margin:0}.news-card small{color:var(--blue);font-size:10px;font-weight:900;letter-spacing:1px}.cta{background:linear-gradient(110deg,#0a2140,#125ca8);color:white;border-radius:18px;padding:28px;display:flex;align-items:center;justify-content:space-between;gap:15px}.cta h2{margin:0 0 6px}.cta p{margin:0;color:#c6d9ec;font-size:12px}.footer{background:#041022;color:#a8bbd2;padding:38px 0 18px}.footgrid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:22px}.footer h3{color:white}.footer p,.footer a{color:#a8bbd2;font-size:12px;line-height:1.8}.footer a{display:block}.copy{border-top:1px solid #ffffff22;margin-top:22px;padding-top:15px;font-size:10px;display:flex;justify-content:space-between;gap:10px}.modal{display:none;position:fixed;inset:0;background:#0009;z-index:30;place-items:center;padding:18px}.modal.show{display:grid}.box{background:white;padding:23px;border-radius:16px;width:min(420px,100%)}.box label{display:block;font-size:12px;font-weight:800;margin:12px 0 5px}.box input,.box textarea{width:100%;padding:11px;border:1px solid var(--line);border-radius:8px}.box textarea{min-height:85px}.rowbtn{display:flex;gap:8px;margin-top:14px}.rowbtn button{flex:1}.toast{position:fixed;bottom:18px;left:50%;transform:translate(-50%,20px);opacity:0;background:#07172e;color:white;padding:11px 16px;border-radius:9px;z-index:40;font-size:12px;transition:.2s}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:780px){.links{display:none;position:absolute;top:72px;left:0;right:0;background:#07172e;padding:18px 4%;flex-direction:column}.links.open{display:flex}.menu{display:block}.hero-grid{grid-template-columns:1fr;padding:48px 0}.ball{font-size:135px}.matches,.news{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr}.players{grid-template-columns:repeat(2,1fr)}.footgrid{grid-template-columns:1fr 1fr}.section{padding:45px 0}}
+@media(max-width:480px){.top .wrap{font-size:9px}.hero h1{font-size:43px}.hero p{font-size:13px}.matches,.news{grid-template-columns:1fr}.head{align-items:start;flex-direction:column}.cta{align-items:flex-start;flex-direction:column}.footgrid{grid-template-columns:1fr}.copy{flex-direction:column}}
+</style></head>
 <body>
-<main>
-  <div class="pin">📍</div>
-  <h1>Share your location</h1>
-  <p>This page can share your current location with the person who sent you the link. Your browser will ask for permission first.</p>
-  <div class="notice">Your location is only shared if you choose to allow access and press the share button. Nothing is collected in the background.</div>
-
-  <section id="setup">
-    <label for="number">Your WhatsApp number (with country code)</label>
-    <input id="number" inputmode="tel" placeholder="e.g. 2567XXXXXXXX" autocomplete="tel">
-    <p class="small">Enter the number that should receive the location. Use digits only, including the country code.</p>
-    <button id="make">Create my sharing link</button>
-    <div id="linkArea" class="hidden">
-      <label for="shareLink">Your link</label>
-      <input id="shareLink" readonly>
-      <button class="secondary" id="copy">Copy link</button>
-      <p class="small">Host this HTML file on a secure HTTPS website first. Then use the hosted address in the link.</p>
-    </div>
-  </section>
-
-  <section id="share" class="hidden">
-    <button id="locate">Allow location and share on WhatsApp</button>
-    <p class="small">Your device may ask you to allow location access. You can decline at any time.</p>
-  </section>
-  <div id="status" role="status" aria-live="polite"></div>
+<div class="top"><div class="wrap"><span>🔴 VICTORIA FC • OFFICIAL CLUB WEBSITE</span><span>TOGETHER WE PLAY. TOGETHER WE RISE.</span></div></div>
+<header class="header"><div class="wrap nav"><a class="brand" href="#home"><span class="crest">V</span><span>VICTORIA FC<small>FOOTBALL CLUB</small></span></a><nav class="links" id="links"><a href="#home">HOME</a><a href="#matches">MATCHES</a><a href="#table">STANDINGS</a><a href="#squad">SQUAD</a><a href="#news">NEWS</a></nav><button class="menu" id="menu" aria-label="Menu">☰</button></div></header>
+<main id="home">
+<section class="hero"><div class="wrap hero-grid"><div><div class="eyebrow">WELCOME TO THE HOME OF VICTORIA</div><h1>ONE CLUB.<br><span>ONE FAMILY.</span></h1><p>Welcome to Victoria FC. Follow the team, meet the players, check upcoming fixtures and stay connected with every moment of our football journey.</p><div class="actions"><a class="btn" href="#matches">VIEW FIXTURES ↗</a><a class="btn alt" href="#squad">MEET THE SQUAD</a></div></div><div class="ball">⚽</div></div></section>
+<div class="ticker"><b>VICTORIA FC</b>　•　COURAGE　•　UNITY　•　DISCIPLINE　•　RESPECT</div>
+<section class="section" id="matches"><div class="wrap"><div class="head"><div><div class="eyebrow">DON'T MISS THE ACTION</div><h2>Fixtures & Matchday</h2></div><p>Sample fixtures — update with confirmed details.</p></div><div class="grid matches" id="matchGrid"></div></div></section>
+<section class="section" id="table" style="padding-top:0"><div class="wrap"><div class="head"><div><div class="eyebrow">THE RACE FOR GLORY</div><h2>League Centre</h2></div><p>Illustrative table, not live competition data.</p></div><div class="split"><div class="card table-card"><div class="table-title"><h3>League standings</h3><p class="muted">Example standings — edit for your league</p></div><div class="scroll"><table><thead><tr><th>Club</th><th>P</th><th>W</th><th>D</th><th>L</th><th>Pts</th></tr></thead><tbody id="tableBody"></tbody></table></div></div><div class="card"><div class="eyebrow">OUR CLUB VALUES</div><h2>More than a team.</h2><p class="muted" style="line-height:1.8">Victoria FC is built on teamwork, commitment and respect. Every player, supporter and volunteer is part of the same journey.</p><h3 style="color:var(--blue)">11 players. One team. One purpose.</h3></div></div></div></section>
+<section class="section" id="squad"><div class="wrap"><div class="head"><div><div class="eyebrow">MEET THE TEAM</div><h2>First Team Squad</h2></div><p>Search players or filter by position.</p></div><div class="tools"><input id="search" placeholder="Search player name..." aria-label="Search players"><select id="filter" aria-label="Filter position"><option value="all">All positions</option><option>Goalkeeper</option><option>Defender</option><option>Midfielder</option><option>Forward</option></select></div><div class="grid players" id="playerGrid"></div><p class="muted">Squad names and positions are editable sample club content. Confirm player details before publishing.</p></div></section>
+<section class="section" id="news"><div class="wrap"><div class="head"><div><div class="eyebrow">FROM THE CLUB</div><h2>Latest Club Updates</h2></div><p>Replace sample stories with real news.</p></div><div class="grid news"><article class="card news-card"><div class="news-art">🏟️</div><small>CLUB CULTURE</small><h3>Built on unity and ambition</h3><p>Victoria FC continues to grow through teamwork, discipline and a shared love of the game.</p></article><article class="card news-card"><div class="news-art" style="background:linear-gradient(135deg,#163a42,#159b82)">⚽</div><small>TRAINING</small><h3>Preparation makes the difference</h3><p>Focused preparation, communication and hard work are at the heart of every performance.</p></article><article class="card news-card"><div class="news-art" style="background:linear-gradient(135deg,#4b285e,#a34f9b)">🙌</div><small>SUPPORTERS</small><h3>Our supporters, our strength</h3><p>Thank you to everyone who stands with the team on matchdays and beyond.</p></article></div></div></section>
+<section class="section" style="padding-top:0"><div class="wrap"><div class="cta"><div><h2>Stand with Victoria.</h2><p>Want to support the club or ask a question?</p></div><button class="btn" onclick="openContact()">CONTACT THE CLUB ↗</button></div></div></section>
 </main>
+<footer class="footer"><div class="wrap"><div class="footgrid"><div><div class="brand"><span class="crest">V</span><span>VICTORIA FC<small>FOOTBALL CLUB</small></span></div><p>One club, one family. A football community built on unity, courage and respect.</p></div><div><h3>Explore</h3><a href="#matches">Fixtures</a><a href="#table">League Centre</a><a href="#squad">Squad</a><a href="#news">Club Updates</a></div><div><h3>Club contact</h3><p>Add the club's official email or phone number before launch.</p></div></div><div class="copy"><span>© <span id="year"></span> Victoria FC. All rights reserved.</span><span>Club website demo • Update sample details before launch.</span></div></div></footer>
+<div class="modal" id="modal"><div class="box"><h2>Contact Victoria FC</h2><p class="muted">This demo prepares an email. Add your club email in the JavaScript first.</p><form id="contactForm"><label for="name">Your name</label><input id="name" required><label for="email">Your email</label><input id="email" type="email" required><label for="msg">Message</label><textarea id="msg" required></textarea><div class="rowbtn"><button class="btn" type="submit">Prepare email</button><button class="btn" style="background:#e9eef5;color:#172" type="button" onclick="closeContact()">Close</button></div></form></div></div><div class="toast" id="toast"></div>
 <script>
-const params = new URLSearchParams(location.search);
-const recipient = (params.get('to') || '').replace(/\D/g,'');
-const setup = document.getElementById('setup');
-const share = document.getElementById('share');
-const statusBox = document.getElementById('status');
-
-if (recipient) {
-  setup.classList.add('hidden');
-  share.classList.remove('hidden');
-}
-
-document.getElementById('make').addEventListener('click', () => {
-  const n = document.getElementById('number').value.replace(/\D/g,'');
-  if (n.length < 8) { statusBox.textContent = 'Enter a valid WhatsApp number with country code.'; return; }
-  const base = location.href.split('?')[0].split('#')[0];
-  if (!/^https:\/\//i.test(base)) {
-    statusBox.textContent = 'First host this file on an HTTPS website. Location access usually requires HTTPS.';
-    return;
-  }
-  document.getElementById('shareLink').value = base + '?to=' + encodeURIComponent(n);
-  document.getElementById('linkArea').classList.remove('hidden');
-  statusBox.textContent = 'Your sharing link is ready.';
-});
-document.getElementById('copy').addEventListener('click', async () => {
-  const field = document.getElementById('shareLink');
-  try { await navigator.clipboard.writeText(field.value); statusBox.textContent = 'Link copied.'; }
-  catch { field.select(); statusBox.textContent = 'Select and copy the link.'; }
-});
-document.getElementById('locate').addEventListener('click', () => {
-  if (!navigator.geolocation) { statusBox.textContent = 'Location is not supported by this browser.'; return; }
-  statusBox.textContent = 'Waiting for your permission and GPS location…';
-  navigator.geolocation.getCurrentPosition(pos => {
-    const lat = pos.coords.latitude.toFixed(6);
-    const lon = pos.coords.longitude.toFixed(6);
-    const map = 'https://www.google.com/maps?q=' + lat + ',' + lon;
-    const message = 'I choose to share my current location with you: ' + map;
-    statusBox.textContent = 'Location found. Opening WhatsApp so you can send it.';
-    location.href = 'https://wa.me/' + recipient + '?text=' + encodeURIComponent(message);
-  }, err => {
-    const messages = {
-      1: 'Location permission was not granted. You can enable it in your browser settings if you wish.',
-      2: 'Your location could not be determined. Check GPS and try again.',
-      3: 'The location request timed out. Try again.'
-    };
-    statusBox.textContent = messages[err.code] || 'Could not get your location.';
-  }, {enableHighAccuracy:true, timeout:20000, maximumAge:0});
-});
-</script>
-</body>
-</html>
+const players=[
+["CEO","Goalkeeper",1,"GK"],["Emma","Defender",2,"RB"],["Ben","Defender",3,"LB"],["Raymon","Defender",4,"CB"],["Tamz","Defender",5,"CB"],["Disan","Midfielder",6,"CM"],["Bipale","Midfielder",8,"CM"],["Jose","Forward",7,"RW"],["Yawe","Forward",9,"ST"],["Henry","Forward",10,"Forward"],["Regan","Forward",11,"LW"]
+];
+const fixtures=[
+["DATE TO CONFIRM","VICTORIA","CITY","Venue to be confirmed"],["DATE TO CONFIRM","VICTORIA","UNITED","Venue to be confirmed"],["DATE TO CONFIRM","RANGERS","VICTORIA","Venue to be confirmed"]
+];
+const standings=[["Victoria FC",0,0,0,0,0],["City FC",0,0,0,0,0],["United FC",0,0,0,0,0],["Rangers FC",0,0,0,0,0],["Athletic FC",0,0,0,0,0]];
+const $=s=>document.querySelector(s);
+function renderMatches(){$("#matchGrid").innerHTML=fixtures.map(f=>`<article class="card match"><div class="meta"><span>${f[0]}</span><span class="status">UPCOMING</span></div><div class="teams"><div class="team"><div class="badge">V</div>${f[1]}</div><span class="vs">VS</span><div class="team opponent"><div class="badge">${f[2][0]}</div>${f[2]}</div></div><div class="bottom"><span>📍 ${f[3]}</span><b>Time TBC</b></div></article>`).join("")}
+function renderTable(){$("#tableBody").innerHTML=standings.map((r,i)=>`<tr class="${i===0?"highlight":""}"><td><div class="club">${i+1}. <span class="mini">${r[0][0]}</span>${r[0]}</div></td>${r.slice(1).map(n=>`<td>${n}</td>`).join("")}</tr>`).join("")}
+function renderPlayers(){let q=$("#search").value.toLowerCase(),f=$("#filter").value;let list=players.filter(p=>(p[0].toLowerCase().includes(q)||p[3].toLowerCase().includes(q))&&(f==="all"||p[1]===f));$("#playerGrid").innerHTML=list.length?list.map(p=>`<article class="card player"><div class="player-top"><span class="num">#${p[2]}</span><div class="shirt">👕</div><small>VICTORIA FC</small></div><div class="player-info"><h3>${p[0]}</h3><p>First Team</p><span class="pos">${p[3]} • ${p[1]}</span></div></article>`).join(""):"<p>No players found.</p>"}
+$("#search").addEventListener("input",renderPlayers);$("#filter").addEventListener("change",renderPlayers);$("#menu").addEventListener("click",()=>$("#links").classList.toggle("open"));document.querySelectorAll("#links a").forEach(a=>a.addEventListener("click",()=>$("#links").classList.remove("open")));
+function openContact(){$("#modal").classList.add("show")}function closeContact(){$("#modal").classList.remove("show")}$("#modal").addEventListener("click",e=>{if(e.target.id==="modal")closeContact()});
+$("#contactForm").addEventListener("submit",e=>{e.preventDefault();const clubEmail="";if(!clubEmail){showToast("Add your club email in the JavaScript before using this form.");return}let subject=encodeURIComponent("Message for Victoria FC"),body=encodeURIComponent(`Name: ${$("#name").value}\nEmail: ${$("#email").value}\n\n${$("#msg").value}`);location.href=`mailto:${clubEmail}?subject=${subject}&body=${body}`;closeContact()});
+function showToast(s){let t=$("#toast");t.textContent=s;t.classList.add("show");setTimeout(()=>t.classList.remove("show"),2400)}
+$("#year").textContent=new Date().getFullYear();renderMatches();renderTable();renderPlayers();
+</script></body></html>
